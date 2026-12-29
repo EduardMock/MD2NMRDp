@@ -1,0 +1,10 @@
+# 1H relaxation of liquid water.
+# total: measured, K. Krynicki, Physica 32, 167 (1966), as given in arXiv:2411.12545 (Paschek et al. 2024).
+# intra, inter: not measured directly but derived from mixtures with organic liquids, E. v. Goldammer, M. D. Zeidler,
+# Ber. Bunsenges. Phys. Chem. 73, 4 (1969), as given in Table III of J. Chem. Phys. 160, 074102 (2024); frequency from
+# its erratum, 161, 139902 (2024). No uncertainty is given there.
+T_K,contribution,field_MHz,R1_per_s,R1_err_per_s
+273,total,28,0.578,
+298,total,28,0.280,0.003
+298,intra,20,0.170,
+298,inter,20,0.110,

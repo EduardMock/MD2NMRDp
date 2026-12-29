@@ -1,0 +1,10 @@
+docs/refs/*.pdf
+__pycache__/
+tests/data/*.npz
+tests/data/freedrelax/
+pytest-*.log
+*.out
+examples/water/run/
+*-[0-9]*.log
+tests/data/p222h_ntf2/
+tests/output/

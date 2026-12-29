@@ -1,0 +1,13 @@
+# Water at 273 and 298 K from the correlation functions of Paschek et al. 2024 (8192 molecules): no trajectory needed.
+root:         data
+system:       water
+residues:     {water: SOL}
+pairs:        ["H-H"]
+temperatures: [273, 298]
+runs:         [nvt]
+fields_MHz:   {min: 0.01, max: 100000, n: 200}     # up to 100 GHz: water disperses above every NMR magnet
+
+correction:
+  diffusion:      yeh-hummer                       # as in the paper: D' without the finite-size effect
+  viscosity_mPas: {273: 1.76, 298: 0.855}          # TIP4P/2005
+  kww_fit_ps:     {H-H: [1, 100]}

@@ -1,0 +1,22 @@
+# Water example: 2048 TIP4P/2005, NVT, 298 K (Paschek 2024, FreeDRelax). Format of PLAN.md section 2.
+# run/analysis/298K/nvt/ holds links to the H-only files of the MD run (hw.gro, md.xtc; README step 4):
+# run/298K/nvt/ also holds md.tpr of all atoms, which md2nmrdp would take as the topology.
+root:         run/analysis
+system:       water
+residues:     {water: SOL}
+groups:       {water: {OH2: hw}}         # hw.gro has no bonds: the two H of a water are one group
+pairs:        ["H-H"]
+temperatures: [298]
+runs:         [nvt]
+fields_MHz:   {min: 0.01, max: 1000, n: 200}
+
+correction:
+  inter:      hwang-freed
+  intra:      kww
+  diffusion:  msd
+  kww_fit_ps: {H-H: [1, 100]}            # KWW window of Paschek 2024 for H-H intra
+  msd_fit_ns: [0.1, 5]                   # lags reach run/4 = 5 ns
+
+estimates:                               # for nmrd.plan() before compute (Paschek 2024 Table I)
+  d_nm: 0.193
+  D_inter_m2_s: {298: 4.6e-9}

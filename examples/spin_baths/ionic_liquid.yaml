@@ -1,0 +1,15 @@
+# A phosphonium ionic liquid with three nuclei: every pair of 1H, 19F and 31P.
+# Replace the residue names, temperatures and windows by those of your own runs.
+root:         data                       # folder with <T>K/nvt/ (topology with bonds, trajectory)
+system:       phosphonium_ntf2
+residues:     {cation: TEP, anion: NTF2}
+pairs:        ["H-H", "H-F", "H-P",      # observed 1H, one entry per bath
+               "F-F", "F-H", "F-P",      # observed 19F
+               "P-H", "P-F", "P-P"]      # observed 31P
+temperatures: [298, 318, 338, 358]
+runs:         [nvt]
+fields_MHz:   {min: 0.01, max: 400, n: 200}
+
+correction:
+  kww_fit_ps: {H-H: [200, 2000], H-P: [200, 2000], P-H: [200, 2000], F-F: [200, 2000]}   # pairs inside one ion
+  msd_fit_ns: [1, 10]

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2nmrdp"
+version = "1.0.0.dev0"
+description = "NMR relaxation dispersion profiles from molecular-dynamics trajectories of liquids"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "matplotlib", "MDAnalysis", "rdkit", "pyyaml"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["md2nmrdp"]
+package-data = {md2nmrdp = ["*.mplstyle"]}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
