@@ -13,7 +13,8 @@
   <a href="#spin-baths">Spin baths</a> ·
   <a href="#your-own-liquid">Your own liquid</a> ·
   <a href="#install">Install</a> ·
-  <a href="docs/manual.md">Manual</a>
+  <a href="docs/manual.md">Manual</a> ·
+  <a href="#papers">Papers</a>
 </p>
 
 md2nmrdp reads the trajectory of a liquid and gives the longitudinal relaxation rate R₁ of ¹H, ¹⁹F and ³¹P
@@ -171,5 +172,26 @@ can also take the dependencies from PyPI (not tested). At the PCI group in Rosto
 Version 1.0.0.dev0. The licence is not decided yet; there is no `LICENSE` file.
 The 2023 code (class `DDrelax`) is still importable as `md2nmrdp.nmrd` in an environment with SciPy < 1.14.
 
-Method and reference data: Paschek, Busch, Mock, Ludwig and Strate, J. Chem. Phys. 160, 074102 (2024),
-erratum 161, 139902 (2024).
+## Papers
+
+**The method**
+
+- D. Paschek, J. Busch, E. Mock, R. Ludwig, A. Strate, *Computing the frequency-dependent NMR relaxation of ¹H nuclei in liquid water*,
+  J. Chem. Phys. 160, 074102 (2024). [Paper](https://doi.org/10.1063/5.0191052) · [arXiv](https://arxiv.org/abs/2312.02712) ·
+  [Erratum](https://doi.org/10.1063/5.0238357)
+- D. Paschek, J. Busch, A. M. Chiramel Tony, R. Ludwig, A. Strate, N. Stolte, H. Forbert, D. Marx, *When theory meets experiment: What does it
+  take to accurately predict ¹H NMR dipolar relaxation rates in neat liquid water from theory?*, J. Chem. Phys. 162, 054501 (2025).
+  [Paper](https://doi.org/10.1063/5.0249826) · [arXiv](https://arxiv.org/abs/2411.12545)
+- A. M. Chiramel Tony, L. Kruse, J. Busch, A. Strate, R. Ludwig, D. Paschek, *Deciphering the anion dynamics in the fully deuterated
+  pyridinium-based ionic liquid [C₅Py][NTf₂] via ¹⁹F fast field cycling NMR relaxometry and MD simulation*,
+  Phys. Chem. Chem. Phys. 28, 22710 (2026). [Paper](https://doi.org/10.1039/d6cp02652d)
+
+**The models behind it**
+
+- L.-P. Hwang, J. H. Freed, *Dynamic effects of pair correlation functions on spin relaxation by translational diffusion in liquids*,
+  J. Chem. Phys. 63, 4017 (1975). [Paper](https://doi.org/10.1063/1.431841)
+- Y. Ayant, E. Belorizky, J. Aluzon, J. Gallice, *Calcul des densités spectrales résultant d'un mouvement aléatoire de translation en
+  relaxation par interaction dipolaire magnétique dans les liquides*, J. Phys. (Paris) 36, 991 (1975).
+  [Paper](https://doi.org/10.1051/jphys:019750036010099100)
+- I.-C. Yeh, G. Hummer, *System-size dependence of diffusion coefficients and viscosities from molecular dynamics simulations with periodic
+  boundary conditions*, J. Phys. Chem. B 108, 15873 (2004). [Paper](https://doi.org/10.1021/jp0477147)
